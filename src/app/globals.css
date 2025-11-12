@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.pin-spacer {
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+}
+
+.logo path {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  opacity: 0;
+}
+.box{
+  opacity: 0;
+}
